@@ -42,7 +42,7 @@ try
 {
     stopwatch.Stop();
     TimeSpan elapsed = stopwatch.Elapsed;
-    Console.WriteLine($"Well done!\n{iritationCounter-1} iterations completed in {(int)elapsed.TotalHours} hours, {elapsed.Minutes} minutes and {elapsed.Seconds} seconds!");
+    Console.WriteLine($"Well done!\n{iritationCounter-1} iterations completed in {(int)elapsed.TotalHours} hour{(((int)elapsed.TotalHours != 1) ? "s" : "")}, {elapsed.Minutes} minute{(((int)elapsed.Minutes != 1) ? "s" : "")} and {elapsed.Seconds} second{(((int)elapsed.Seconds != 1) ? "s" : "")}!");
     Thread.Sleep(5000);    
 }
 
